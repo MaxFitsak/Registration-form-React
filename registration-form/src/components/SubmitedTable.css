@@ -1,0 +1,26 @@
+.submitted-section {
+  margin-top: 24px;
+}
+
+.submitted-section__title {
+  margin-bottom: 12px;
+  font-size: 18px;
+}
+
+.submitted-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.submitted-table th,
+.submitted-table td {
+  border: 1px solid #cbd5e1;
+  padding: 8px 12px;
+  text-align: left;
+}
+
+.submitted-table th {
+  width: 180px;
+  background-color: #f1f5f9;
+  font-weight: 600;
+}

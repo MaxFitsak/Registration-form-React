@@ -1,0 +1,18 @@
+.position-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.position-field__label {
+  min-width: 130px;
+  font-weight: 500;
+}
+
+.position-field__select {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  font-size: 14px;
+}

@@ -1,0 +1,22 @@
+.gender-field {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.gender-field__label {
+  min-width: 130px;
+  font-weight: 500;
+}
+
+.gender-field__options {
+  display: flex;
+  gap: 16px;
+}
+
+.gender-field__option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}

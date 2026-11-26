@@ -1,0 +1,23 @@
+.spec-field {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.spec-field__label {
+  min-width: 130px;
+  font-weight: 500;
+}
+
+.spec-field__list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.spec-field__option {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
